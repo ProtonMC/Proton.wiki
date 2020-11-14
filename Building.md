@@ -108,3 +108,15 @@ This module adds a magma bricks block with a stair, slab and wall variant.
     * Behaves like vanilla slabs
 * Magma Brick Wall (`proton:magma_bricks_wall`)
     * Behaves like vanilla walls
+
+### Items
+* Magma Bricks (`proton:magma_bricks`)
+* Magma Brick Stairs (`proton:magma_bricks_stairs`)
+* Magma Brick Slab (`proton:magma_bricks_slab`)
+* Magma Brick Wall (`proton:magma_bricks_wall`)
+
+### Configuration
+* `enabled`
+    * Type: `boolean`
+    * Description: Is this module enabled?
+    * Default value: `true`
