@@ -12,3 +12,4 @@ Module by [@kara-b](https://github.com/kara-b).
 
 ### Configuration
 * `enabled` - is this module is enabled?
+    * Default Value: `true`.
