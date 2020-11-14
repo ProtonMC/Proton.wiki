@@ -94,3 +94,11 @@ This module adds a few compressed blocks mainly for storage, but some have abili
     * Type: `int`
     * Description: Determines the luminance amount of the bluest ice block
     * Default value: `3`
+
+## Magma Bricks
+Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/MagmaBrickModule.java). Module by [@TehcJS](https://github.com/TehcJS).
+
+This module adds a magma bricks block with a stair, slab and wall variant.
+
+### Blocks
+* Magma Bricks
