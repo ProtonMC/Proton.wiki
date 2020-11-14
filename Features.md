@@ -6,10 +6,10 @@ Every module can be enabled or disabled entirely, and some have other configurat
 ## Modules
 
 ### [Building](Building)
-* [Bamboo Mat](Building#Bamboo Mat)
-* [Cobblestone Bricks](Building#Cobblestone Bricks)
-* [Compressed Items](Building#Compressed Items)
-* [Magma Bricks](Building#Magma Brick)
-* [Stained Planks](Building#Stained Planks)
-* [Thatch](Building#Thatch)
-* [Turf](Building#Turf)
+* [Bamboo Mat](Building#bamboo-mat)
+* [Cobblestone Bricks](Building#cobblestone-bricks)
+* [Compressed Items](Building#compressed-items)
+* [Magma Bricks](Building#magma-bricks)
+* [Stained Planks](Building#stained-planks)
+* [Thatch](Building#thatch)
+* [Turf](Building#turf)
