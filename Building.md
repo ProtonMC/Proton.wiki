@@ -4,6 +4,8 @@ The *Building* category contains **7** modules, here they are.
 Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/BambooMatModule.java).
 Module by [@kara-b](https://github.com/kara-b).
 
+This module adds a decorative Bamboo Mat block which can be placed directionally.
+
 ### Blocks
 * Bamboo Mat (`proton:bamboo_mat`)
     * Directional
@@ -17,9 +19,12 @@ Module by [@kara-b](https://github.com/kara-b).
 * `enabled`
     * Type: `boolean`
     * Description: Is the module enabled?
+    * Default value: `true`
 
 ## Cobblestone Bricks
 Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/CobblestoneBricksModule.java). Module by [@redcreeper14385](https://github.com/redcreeper14385).
+
+This module adds decorative cobblestone and mossy cobblestone bricks. They also come in stair and slab form.
 
 ### Blocks
 * Cobblestone Bricks (`proton:cobblestone_bricks`)
@@ -46,3 +51,46 @@ Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/
 * `enabled`
     * Type: `boolean`
     * Description: Is the module enabled?
+    * Default value: `true`
+
+## Compressed Items
+Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/CompressedItemsModule.java). Module by [@YTG1234](https://github.com/YTG1234).
+
+This module adds a few compressed blocks mainly for storage, but some have abilities as well.
+
+### Blocks
+* Compressed Nether Star (`proton:compressed_nether_star`)
+    * Immune to explosions
+* Bluer Ice (`proton:bluer_ice`)
+    * Configurable Slipperiness
+* Bluest Ice (`proton:bluest_ice`)
+    * Configurable Slipperiness
+* Compressed Diamond Block (`proton:compressed_diamond_block`)
+
+### Items
+* Compressed Nether Star (`proton:compressed_nether_star`)
+    * Crafted with 9 Nether Stars
+* Bluer Ice (`proton:bluer_ice`)
+    * Crafted with 9 Blue Ice items
+* Bluest Ice (`proton:bluest_ice`)
+    * Crafted with 9 Bluer Ice items.
+* Compressed Diamond Block (`proton:compressed_diamond_block`)
+    * Crafted with 9 diamond blocks.
+
+### Configuration
+* `enabled`
+    * Type: `boolean`
+    * Description: Is this module enabled?
+    * Default value: `true`
+* `bluerIceSlipperiness`
+    * Type: `double`
+    * Description: Determines the slipperiness value of the bluer ice block
+    * Default value: `0.9998`
+* `bluestIceSlipperiness`
+    * Type: `double`
+    * Description: Determines the slipperiness value of the bluest ice block
+    * Default value: `1.1`
+* `bluestIceLuminance`
+    * Type: `int`
+    * Description: Determines the luminance amount of the bluest ice block
+    * Default value: `3`
