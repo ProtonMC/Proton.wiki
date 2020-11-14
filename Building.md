@@ -141,3 +141,38 @@ This module adds, well, stained planks! (Also slabs and stairs)
 * Block Items for the above Blocks
 
 **Recipes are what you'd expect from slabs and stairs**.
+
+### Configuration
+* `enabled`
+    * Type: `boolean`
+    * Description: Is this module enabled?
+    * Default value: `true`
+
+## Thatch
+Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/ThatchModule.java). Module by [@kara-b](https://github.com/kara-b).
+
+This module adds a Thatch block that reduces your fall damage.
+
+### Blocks
+* Thatch (`proton:thatch`)
+    * Is flammable
+    * Reduces your fall damage by a configurable amount
+    * Is compostable
+* Thatch Slab (`proton:thatch_slab`)
+* Thatch Stairs (`proton:thatch_stairs`)
+
+### Items
+* Block Items for slab and stairs
+    * Crafted as you'd expect
+* Thatch (`proton:thatch`)
+    * Crafted using 4 wheat, reversible
+
+### Configuration
+* `enabled`
+    * Type: `boolean`
+    * Description: Is this module enabled?
+    * Default value: `true`
+* `fallDamageMultiplier`
+    * Type: `double`
+    * Description: The amount the fall damage is multiplied by when landing on the thatch block
+    * Default value: `0.5`
