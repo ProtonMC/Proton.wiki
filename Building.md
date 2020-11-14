@@ -176,3 +176,28 @@ This module adds a Thatch block that reduces your fall damage.
     * Type: `double`
     * Description: The amount the fall damage is multiplied by when landing on the thatch block
     * Default value: `0.5`
+
+## Turf
+Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/TurfModule.java). Module by [@kara-b](https://github.com/kara-b).
+
+This module adds a Turf block.
+
+### Blocks
+* Turf (`proton:turf`)
+    * Has the grass texture on all sides
+    * Picks up the grass color from the biome
+* Turf Slab (`proton:turf_slab`)
+    * Behaves like the Turf block
+* Turf Stairs
+    * Behaves like the turf block
+
+### Items
+* Block Items for slab and stairs
+* Turf (`proton:turf`)
+    * Crafted using 4 grass blocks
+
+### Configuration
+* `enabled`
+    * Type: `boolean`
+    * Description: Is this module enabled?
+    * Default value: `true`
