@@ -3,7 +3,7 @@ The *Building* category contains **7** modules, here they are.
 ## Bamboo Mat
 Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/BambooMatModule.java).
 
-Module by @kara-b .
+Module by [@kara-b](https://github.com/kara-b).
 
 ### Blocks
 * Bamboo Mat (`proton:bamboo_mat`)
