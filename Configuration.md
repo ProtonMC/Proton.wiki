@@ -16,7 +16,7 @@ Tiny Config uses a modular approach of `Saveable`s.
     * For the most part, it's the same.
 
 ### Using the configuration screen
-* You can open the Proton configuration screen through the `p` menu in the title screen or through ModMenu.
+* You can open the Proton configuration screen through the `p` button in the title screen or through ModMenu.
 * The configuration screen is divided up into *module categories*.
 * When you click on a category, the screen will show all modules in that category.
 * To change configurable values for a specific module, expand it by clicking on its name.
