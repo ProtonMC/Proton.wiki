@@ -12,7 +12,6 @@ This module adds a decorative Bamboo Mat block which can be placed directionally
 
 ### Items
 * Bamboo Mat (`proton:bamboo_mat`)
-    * Item for the Bamboo Mat block.
     * Made with 5 bamboo and 4 sticks
 
 ### Configuration
@@ -40,12 +39,7 @@ This module adds decorative cobblestone and mossy cobblestone bricks. They also 
 
 
 ### Items
-* Cobblestone Bricks (`proton:cobblestone_bricks`)
-* Cobblestone Brick Stairs (`proton:cobblestone_bricks_stairs`)
-* Cobblestone Brick Slab (`proton:cobblestone_bricks_slab`)
-* Mossy Cobblestone Bricks (`proton:mossy_cobblestone_bricks`)
-* Mossy Cobblestone Brick Stairs (`proton:mossy_cobblestone_bricks_stairs`)
-* Mossy Cobblestone Brick Slab (`proton:mossy_cobblestone_bricks_slab`)
+* Block Items for the above blocks
 
 ### Configuration
 * `enabled`
@@ -110,13 +104,40 @@ This module adds a magma bricks block with a stair, slab and wall variant.
     * Behaves like vanilla walls
 
 ### Items
-* Magma Bricks (`proton:magma_bricks`)
-* Magma Brick Stairs (`proton:magma_bricks_stairs`)
-* Magma Brick Slab (`proton:magma_bricks_slab`)
-* Magma Brick Wall (`proton:magma_bricks_wall`)
+* Block Items for the above blocks
 
 ### Configuration
 * `enabled`
     * Type: `boolean`
     * Description: Is this module enabled?
     * Default value: `true`
+
+## Stained Planks
+Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/main/src/main/java/io/github/protonmc/proton/module/building/StainedPlanksModule.java). Module by [@redcreeper14385](https://github.com/redcreeper14385).
+
+This module adds, well, stained planks! (Also slabs and stairs)
+
+### Blocks
+* White Stained Planks (`proton:white_stained_planks`)
+* Orange Stained Planks (`proton:orange_stained_planks`)
+* Magenta Stained Planks (`proton:magenta_stained_planks`)
+* Light Blue Stained Planks (`proton:light_blue_stained_planks`)
+* Yellow Stained Planks (`proton:yellow_stained_planks`)
+* Lime Stained Planks (`proton:lime_stained_planks`)
+* Pink Stained Planks (`proton:pink_stained_planks`)
+* Gray Stained Planks (`proton:gray_stained_planks`)
+* Light Gray Stained Planks (`proton:light_gray_stained_planks`)
+* Cyan Stained Planks (`proton:cyan_stained_planks`)
+* Purple Stained Planks (`proton:purple_stained_planks`)
+* Blue Stained Planks (`proton:blue_stained_planks`)
+* Brown Stained Planks (`proton:brown_stained_planks`)
+* Green Stained Planks (`proton:green_stained_planks`)
+* Red Stained Planks (`proton:red_stained_planks`)
+* Black Stained Planks (`proton:black_stained_planks`)
+
+*did you seriously think I'm going to write all the slabs and stairs as well?*
+
+### Items
+* Block Items for the above Blocks
+
+**Recipes are what you'd expect from slabs and stairs**.
