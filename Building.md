@@ -101,5 +101,10 @@ Code for the module can be found [here](https://github.com/ProtonMC/Proton/blob/
 This module adds a magma bricks block with a stair, slab and wall variant.
 
 ### Blocks
-* Magma Bricks
-* Magma Brick Stairs
+* Magma Bricks (`proton:magma_bricks`)
+* Magma Brick Stairs (`proton:magma_bricks_stairs`)
+    * Behaves like vanilla stairs
+* Magma Brick Slab (`proton:magma_bricks_slab`)
+    * Behaves like vanilla slabs
+* Magma Brick Wall (`proton:magma_bricks_wall`)
+    * Behaves like vanilla walls
